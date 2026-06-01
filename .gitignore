@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+deploy/frontend/node_modules/
+deploy/backend/node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/src/.env
+deploy/backend/.env
+deploy/backend/src/.env
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+
+# Build output
+dist/
+frontend/dist/
+backend/dist/
+deploy/frontend/dist/
+coverage/
+backend/coverage/
+
+# Runtime data
+uploads/
+backend/uploads/
+deploy/backend/uploads/
+datalog/
+frontend/datalog/
+*.log
+*.sqlite
+*.db
+
+# Local workspaces and generated artifacts
+.local/
+.tmp/
+.atomcode/
+.claude/
+.agents/
+proofshot-artifacts/
+package-distribute/
+offline-deploy/
+temp/
+*.zip
+*.tgz
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Public repo should not carry full data exports.
+database/*dump*.sql
+database/*data*.sql
+database/policy_guide*.sql
+deploy/database/

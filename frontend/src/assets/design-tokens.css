@@ -1,0 +1,156 @@
+/**
+ * Design Tokens - CSS Variables
+ * Based on Vercel/Stripe design system + 2025-2026 SaaS trends
+ * Project: 采购流程政策指导系统
+ */
+
+:root {
+  /* === Primary Brand Colors (深海军蓝) === */
+  --color-primary: #0f172a;
+  --color-primary-light: #1e293b;
+  --color-primary-hover: #334155;
+
+  /* === Accent Colors (品牌紫) === */
+  --color-accent: #667eea;
+  --color-accent-hover: #5a6fd6;
+  --color-accent-muted: rgba(102, 126, 234, 0.12);
+  --color-accent-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+  /* === Background Layers === */
+  --color-bg: #fafbfc;
+  --color-bg-subtle: #f9fafb;
+  --color-bg-muted: #f3f4f6;
+  --color-surface: #ffffff;
+  --color-surface-elevated: #ffffff;
+
+  /* === Text Hierarchy === */
+  --color-text: #1f2937;
+  --color-text-secondary: #6b7280;
+  --color-text-tertiary: #9ca3af;
+  --color-text-inverse: #ffffff;
+
+  /* === Border Colors === */
+  --color-border: rgba(0, 0, 0, 0.06);
+  --color-border-strong: rgba(0, 0, 0, 0.12);
+
+  /* === Functional Colors === */
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+
+  /* === Green Accent (保留绿色用于成功) === */
+  --color-green: #10b981;
+  --color-green-light: rgba(16, 185, 129, 0.12);
+}
+
+/* ============================================
+   2. SHADOW SYSTEM - Vercel Multi-layer Approach
+   ============================================ */
+
+:root {
+  /* Shadow as Border */
+  --shadow-border: 0 0 0 1px var(--color-border);
+  --shadow-border-strong: 0 0 0 1px var(--color-border-strong);
+
+  /* Subtle Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.04);
+
+  /* Elevated Shadows */
+  --shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.08), 0 8px 24px rgba(0, 0, 0, 0.04);
+  --shadow-xl: 0 8px 24px rgba(0, 0, 0, 0.12), 0 16px 40px rgba(0, 0, 0, 0.06);
+  --shadow-2xl: 0 16px 48px rgba(0, 0, 0, 0.16), 0 24px 64px rgba(0, 0, 0, 0.08);
+
+  /* Color Shadows */
+  --shadow-accent: 0 4px 12px rgba(102, 126, 234, 0.25);
+  --shadow-success: 0 4px 12px rgba(16, 185, 129, 0.25);
+}
+
+/* ============================================
+   3. TYPOGRAPHY - Inter with Tight Spacing
+   ============================================ */
+
+:root {
+  /* Font Family */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  --font-mono: 'Courier New', Courier, monospace;
+
+  /* Sizes */
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-lg: 16px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+  --text-3xl: 28px;
+  --text-4xl: 36px;
+
+  /* Weights */
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  /* Letter Spacing - Negative for Headings */
+  --tracking-tight: -0.025em;
+  --tracking-tighter: -0.04em;
+  --tracking-normal: 0em;
+}
+
+/* ============================================
+   4. SPACING SCALE
+   ============================================ */
+
+:root {
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --spacing-20: 80px;
+}
+
+/* ============================================
+   5. BORDER RADIUS
+   ============================================ */
+
+:root {
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-full: 9999px;
+}
+
+/* ============================================
+   6. TRANSITION
+   ============================================ */
+
+:root {
+  --duration-fast: 100ms;
+  --duration-normal: 200ms;
+  --duration-slow: 300ms;
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+}
+
+/* ============================================
+   7. BREAKPOINTS
+   ============================================ */
+
+:root {
+  --bp-sm: 576px;
+  --bp-md: 768px;
+  --bp-lg: 992px;
+  --bp-xl: 1200px;
+}

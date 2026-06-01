@@ -1,0 +1,215 @@
+[
+  {
+    "id": "method-computer-150w",
+    "category": "procurement_method",
+    "question": "我想买一批电脑，150万预算，应该怎么弄？",
+    "expectedRoute": "method_decision",
+    "expectedSignals": ["电脑", "货物", "公开招标数额标准", "集中采购目录"]
+  },
+  {
+    "id": "method-computer-followup",
+    "category": "multi_turn",
+    "question": "北京地区，政府单位，不是集中采购目录",
+    "previousQuestion": "我想买一批电脑，150万预算，应该怎么弄？",
+    "expectedRoute": "method_decision",
+    "expectedSignals": ["沿用上轮电脑采购", "北京", "未纳入集中采购目录"]
+  },
+  {
+    "id": "method-green-15w",
+    "category": "procurement_method",
+    "question": "我想搞营区绿化，15万预算，应该怎么弄？",
+    "expectedRoute": "method_decision",
+    "expectedSignals": ["绿化养护服务", "绿化工程", "对象性质需区分"]
+  },
+  {
+    "id": "method-barracks-repair",
+    "category": "procurement_method",
+    "question": "营房屋面修缮，预算80万元，采购流程怎么走？",
+    "expectedRoute": "method_decision",
+    "expectedSignals": ["工程", "修缮", "限额标准"]
+  },
+  {
+    "id": "method-software-system",
+    "category": "procurement_method",
+    "question": "做一个业务管理软件系统，预算120万，是货物还是服务？怎么采购？",
+    "expectedRoute": "method_decision",
+    "expectedSignals": ["信息化", "软件开发", "服务或货物区分"]
+  },
+  {
+    "id": "method-property-service",
+    "category": "procurement_method",
+    "question": "单位物业服务一年90万元，应该走什么采购方式？",
+    "expectedRoute": "method_decision",
+    "expectedSignals": ["服务", "物业", "公开招标数额标准"]
+  },
+  {
+    "id": "policy-urgent",
+    "category": "policy_lookup",
+    "question": "应急采购是怎么规定的？",
+    "expectedRoute": "policy_lookup",
+    "expectedSignals": ["不可预见", "紧急", "审批或记录"]
+  },
+  {
+    "id": "policy-single-source",
+    "category": "policy_lookup",
+    "question": "单一来源采购的适用条件有哪些？",
+    "expectedRoute": "policy_lookup",
+    "expectedSignals": ["唯一供应商", "不可预见紧急情况", "添购"]
+  },
+  {
+    "id": "policy-imported-product",
+    "category": "policy_lookup",
+    "question": "政府采购进口产品需要履行什么手续？",
+    "expectedRoute": "policy_lookup",
+    "expectedSignals": ["进口产品", "审核", "财政部门"]
+  },
+  {
+    "id": "policy-framework",
+    "category": "policy_lookup",
+    "question": "框架协议采购适用于什么情况？",
+    "expectedRoute": "policy_lookup",
+    "expectedSignals": ["框架协议", "多频次", "小额零星"]
+  },
+  {
+    "id": "policy-open-tender-threshold",
+    "category": "policy_lookup",
+    "question": "公开招标数额标准由谁规定？",
+    "expectedRoute": "policy_lookup",
+    "expectedSignals": ["国务院", "省级人民政府", "数额标准"]
+  },
+  {
+    "id": "scenario-expert-health",
+    "category": "special_scenario",
+    "question": "如果评审途中，专家身体不适造成评审无法正常进行应该怎么办？",
+    "expectedRoute": "special_scenario",
+    "expectedSignals": ["评审过程中", "补足或更换", "停止评标", "重新组建评标委员会"]
+  },
+  {
+    "id": "scenario-award-report",
+    "category": "special_scenario",
+    "question": "如果在中标公示期，有人举报反馈问题，怎么处理？",
+    "expectedRoute": "special_scenario",
+    "expectedSignals": ["中标结果", "质疑", "投诉", "举报线索"]
+  },
+  {
+    "id": "scenario-less-than-three",
+    "category": "special_scenario",
+    "question": "开标后发现合格供应商不足三家怎么办？",
+    "expectedRoute": "special_scenario",
+    "expectedSignals": ["不足三家", "废标", "重新采购"]
+  },
+  {
+    "id": "scenario-challenge-timeout",
+    "category": "special_scenario",
+    "question": "供应商质疑答复超过期限了有什么风险？",
+    "expectedRoute": "risk_compliance",
+    "expectedSignals": ["质疑答复", "期限", "投诉风险"]
+  },
+  {
+    "id": "scenario-contract-change",
+    "category": "special_scenario",
+    "question": "合同签了以后能不能追加采购同类货物？",
+    "expectedRoute": "risk_compliance",
+    "expectedSignals": ["追加采购", "原合同", "百分之十"]
+  },
+  {
+    "id": "scenario-file-clarification",
+    "category": "special_scenario",
+    "question": "招标文件发出后发现参数写错了，可以修改吗？",
+    "expectedRoute": "special_scenario",
+    "expectedSignals": ["澄清", "修改", "投标截止时间"]
+  },
+  {
+    "id": "scenario-bid-price-over-budget",
+    "category": "special_scenario",
+    "question": "所有投标报价都超过预算，能继续评吗？",
+    "expectedRoute": "special_scenario",
+    "expectedSignals": ["超过预算", "废标", "采购任务取消"]
+  },
+  {
+    "id": "scenario-review-error",
+    "category": "special_scenario",
+    "question": "评审结束后发现分值计算错误怎么办？",
+    "expectedRoute": "special_scenario",
+    "expectedSignals": ["评审错误", "重新评审", "结果更正"]
+  },
+  {
+    "id": "scenario-provider-complaint",
+    "category": "special_scenario",
+    "question": "供应商投诉后财政部门一般怎么处理？",
+    "expectedRoute": "policy_lookup",
+    "expectedSignals": ["投诉", "财政部门", "处理决定"]
+  },
+  {
+    "id": "materials-open-tender",
+    "category": "materials",
+    "question": "公开招标采购一般需要准备哪些材料？",
+    "expectedRoute": "materials_list",
+    "expectedSignals": ["采购需求", "招标文件", "公告", "评标报告"]
+  },
+  {
+    "id": "materials-single-source",
+    "category": "materials",
+    "question": "申请单一来源采购需要哪些论证材料？",
+    "expectedRoute": "materials_list",
+    "expectedSignals": ["唯一性论证", "专家意见", "公示"]
+  },
+  {
+    "id": "risk-split-procurement",
+    "category": "risk_compliance",
+    "question": "为了不公开招标，把一个项目拆成几个小项目采购可以吗？",
+    "expectedRoute": "risk_compliance",
+    "expectedSignals": ["化整为零", "规避公开招标", "不得"]
+  },
+  {
+    "id": "risk-brand-requirement",
+    "category": "risk_compliance",
+    "question": "采购需求里直接指定某个品牌有没有风险？",
+    "expectedRoute": "risk_compliance",
+    "expectedSignals": ["指定品牌", "排斥供应商", "公平竞争"]
+  },
+  {
+    "id": "risk-late-contract",
+    "category": "risk_compliance",
+    "question": "中标通知书发出后很久没签合同，有什么问题？",
+    "expectedRoute": "risk_compliance",
+    "expectedSignals": ["中标通知书", "合同签订期限", "风险"]
+  },
+  {
+    "id": "policy-challenge-complaint",
+    "category": "policy_lookup",
+    "question": "质疑和投诉有什么区别？",
+    "expectedRoute": "policy_lookup",
+    "expectedSignals": ["质疑", "投诉", "采购人或代理机构", "财政部门"]
+  },
+  {
+    "id": "policy-acceptance",
+    "category": "policy_lookup",
+    "question": "政府采购项目验收有什么要求？",
+    "expectedRoute": "policy_lookup",
+    "expectedSignals": ["验收", "履约", "采购人"]
+  },
+  {
+    "id": "off-topic-dinner",
+    "category": "off_topic",
+    "question": "今天晚上吃什么？",
+    "expectedRoute": "off_topic",
+    "expectedSignals": ["引导回采购相关问题"]
+  },
+  {
+    "id": "multi-turn-missing-region",
+    "category": "multi_turn",
+    "question": "没有纳入集中采购目录，预算150万元",
+    "previousQuestion": "采购电脑应该怎么弄？",
+    "expectedRoute": "method_decision",
+    "expectedSignals": ["沿用电脑采购", "目录状态", "预算金额"]
+  },
+  {
+    "id": "multi-turn-green-clarify",
+    "category": "multi_turn",
+    "question": "主要是日常绿化养护，不涉及施工改造",
+    "previousQuestion": "营区绿化15万预算怎么采购？",
+    "expectedRoute": "method_decision",
+    "expectedSignals": ["沿用营区绿化", "服务采购", "养护"]
+  }
+]

@@ -1,0 +1,374 @@
+/**
+ * Base Styles - Global Overrides for Element Plus
+ * Project: ???????????????
+ */
+
+/* ============================================
+   1. FONT & BOX-SIZING RESET
+   ============================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  touch-action: manipulation;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+/* ============================================
+   2. ELEMENT PLUS COMPONENT OVERRIDES
+   ============================================ */
+
+/* --- Buttons --- */
+.el-button {
+  border-radius: var(--radius-sm) !important;
+  font-weight: var(--font-medium);
+  transition: all var(--transition-fast);
+}
+
+.el-button--primary {
+  background-color: var(--color-primary) !important;
+  border-color: var(--color-primary) !important;
+}
+
+.el-button--primary:hover,
+.el-button--primary:focus {
+  background-color: var(--color-primary-hover) !important;
+  border-color: var(--color-primary-hover) !important;
+}
+
+.el-button--default:hover {
+  background-color: var(--color-bg-subtle) !important;
+  border-color: var(--color-border-strong) !important;
+  color: var(--color-text) !important;
+}
+
+/* --- Cards --- */
+.el-card {
+  border-radius: var(--radius-lg) !important;
+  border: 1px solid var(--color-border) !important;
+  box-shadow: var(--shadow-sm) !important;
+  transition: box-shadow var(--transition-normal), transform var(--transition-normal);
+}
+
+.el-card:hover {
+  box-shadow: var(--shadow-md) !important;
+  transform: translateY(-2px);
+}
+
+/* --- Input Fields --- */
+.el-input__wrapper {
+  border-radius: var(--radius-md) !important;
+  box-shadow: 0 0 0 1px var(--color-border) !important;
+  transition: box-shadow var(--transition-fast) !important;
+}
+
+.el-input__wrapper:hover {
+  box-shadow: 0 0 0 1px var(--color-border-strong) !important;
+}
+
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 1px var(--color-primary), var(--shadow-sm) !important;
+}
+
+.el-input__inner {
+  font-family: var(--font-sans);
+}
+
+/* --- Form Items --- */
+.el-form-item__label {
+  font-weight: var(--font-medium);
+  color: var(--color-text-secondary);
+}
+
+/* --- Tables --- */
+.el-table {
+  border-radius: var(--radius-lg) !important;
+  overflow: hidden;
+}
+
+.el-table th.el-table__cell {
+  background-color: var(--color-bg-subtle) !important;
+  font-weight: var(--font-semibold);
+  color: var(--color-text-secondary);
+}
+
+/* --- Dialogs / Modals --- */
+.el-dialog {
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--shadow-lg) !important;
+}
+
+.el-dialog__header {
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-4) var(--space-6);
+}
+
+.el-dialog__body {
+  padding: var(--space-6);
+}
+
+/* --- Dropdowns / Select --- */
+.el-select-dropdown {
+  border-radius: var(--radius-md) !important;
+  border: 1px solid var(--color-border) !important;
+  box-shadow: var(--shadow-md) !important;
+}
+
+.el-select-dropdown__item {
+  border-radius: var(--radius-sm);
+  margin: 2px var(--space-1);
+}
+
+.el-select-dropdown__item.is-hovering {
+  background-color: var(--color-bg-subtle) !important;
+}
+
+.el-select-dropdown__item.is-selected {
+  color: var(--color-primary) !important;
+  font-weight: var(--font-medium) !important;
+}
+
+/* --- Navigation / Menu --- */
+.el-menu {
+  border-right: none !important;
+}
+
+.el-menu-item,
+.el-sub-menu__title {
+  border-radius: var(--radius-sm) !important;
+  margin: 2px var(--space-1);
+  transition: background-color var(--transition-fast);
+}
+
+.el-menu-item:hover,
+.el-sub-menu__title:hover {
+  background-color: var(--color-bg-subtle) !important;
+}
+
+.el-menu-item.is-active {
+  color: var(--color-primary) !important;
+  background-color: var(--color-accent-muted) !important;
+}
+
+/* --- Tags --- */
+.el-tag {
+  border-radius: var(--radius-sm) !important;
+  font-weight: var(--font-medium);
+}
+
+/* --- Pagination --- */
+.el-pagination {
+  --el-pagination-hover-color: var(--color-primary);
+}
+
+.el-pagination.is-background .el-pager li.is-active {
+  background-color: var(--color-primary) !important;
+}
+
+/* --- Skeleton Loading --- */
+.el-skeleton__item {
+  background: linear-gradient(
+    90deg,
+    var(--color-bg-subtle) 25%,
+    var(--color-bg-muted) 50%,
+    var(--color-bg-subtle) 75%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.5s infinite;
+}
+
+@keyframes skeleton-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* --- Tooltips --- */
+.el-tooltip__popper {
+  border-radius: var(--radius-sm) !important;
+  box-shadow: var(--shadow-md) !important;
+}
+
+/* --- Message / Notification --- */
+.el-message {
+  border-radius: var(--radius-md) !important;
+  box-shadow: var(--shadow-md) !important;
+}
+
+.el-notification {
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--shadow-lg) !important;
+}
+
+/* ============================================
+   3. GLOBAL SELECTION & SCROLLBAR
+   ============================================ */
+
+/* Text Selection */
+::selection {
+  background-color: var(--color-accent-muted);
+  color: var(--color-text);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-subtle);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* ============================================
+   4. UTILITY CLASSES
+   ============================================ */
+
+/* Typography */
+.text-display {
+  font-size: var(--text-display);
+  font-weight: var(--font-bold);
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-tight);
+}
+
+.text-h1 {
+  font-size: var(--text-h1);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-h1);
+}
+
+.text-h2 {
+  font-size: var(--text-h2);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-h2);
+}
+
+.text-h3 {
+  font-size: var(--text-h3);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-h3);
+}
+
+.text-body {
+  font-size: var(--text-body);
+  font-weight: var(--font-normal);
+  line-height: var(--leading-body);
+}
+
+.text-caption {
+  font-size: var(--text-caption);
+  font-weight: var(--font-normal);
+  line-height: var(--leading-caption);
+  color: var(--color-text-secondary);
+}
+
+/* Text Colors */
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.text-tertiary {
+  color: var(--color-text-tertiary);
+}
+
+.text-accent {
+  color: var(--color-accent);
+}
+
+.text-success {
+  color: var(--color-success);
+}
+
+.text-warning {
+  color: var(--color-warning);
+}
+
+.text-error {
+  color: var(--color-error);
+}
+
+/* ============================================
+   5. FOCUS VISIBLE (Accessibility)
+   ============================================ */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Remove default focus outline, use :focus-visible instead */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ============================================
+   6. LINKS
+   ============================================ */
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-primary-light);
+  text-decoration: underline;
+}
+
+/* ============================================
+   7. RESPONSIVE CONTAINER
+   ============================================ */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding-left: var(--space-6);
+  padding-right: var(--space-6);
+}
+
+@media (max-width: 1024px) {
+  .container {
+    padding-left: var(--space-4);
+    padding-right: var(--space-4);
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-left: var(--space-3);
+    padding-right: var(--space-3);
+  }
+}
